@@ -1,0 +1,374 @@
+潮待町の音に使った録音
+
+必要なところだけを切り出し、雑音を減らし、速さ、音の高さ、響きを変えて使っています。
+「CC BY 4.0」の録音は、録音した方のお名前を添えることを条件に使えるものです。  https://creativecommons.org/licenses/by/4.0/deed.ja
+そのほかの録音は、録音者または公開者が権利を放棄しています(CC0、またはパブリックドメイン)。
+夕方のチャイム、ラジオ、電車の笛など、ここに無い音は計算で作っています。
+
+■ 海
+  Kapellenstraße 1, 40789 Monheim am Rhein, Deutschland - Monheim - Rhine at jetty for canoeists / Frank Schulte
+    MonheimRheinanBootsanleger04.mp3
+    https://archive.org/details/aporee_59957_68861  (Public Domain Mark 1.0)
+  Kamakura, Préfecture de Kanagawa, Japon - Waves at Kamakura / Flavien Gillié
+    20251014PlagedeKamakuraDPA4060binauralDeityPR2.wav
+    https://archive.org/details/aporee_71435_83344  (Public Domain Mark 1.0)
+  Tubkaek Beach - Close recording of small waves on the beach, in Thailand / Felix BLUME
+    MerThailandeprochevagueletteORTFTH181019T01.mp3
+    https://archive.org/details/aporee_47915_54453  (Public Domain Mark 1.0)
+  SSE Library: WATER
+    SURF/WATRSurf_Medium surf on a flat beach_CS_USC.flac
+    https://archive.org/details/SSE_Library_WATER  (CC0 1.0)
+  GOLD TAPE: 53 54 Water
+    G53-12-Distant Surf on Rocks.flac
+    https://archive.org/details/GOLD_TAPE_53_54_Water  (CC0 1.0)
+  GOLD TAPE: 53 54 Water
+    G54-01-Water Splash and Splosh.flac
+    https://archive.org/details/GOLD_TAPE_53_54_Water  (CC0 1.0)
+
+■ 港(船、ロープ、鐘、霧笛)
+  Red Library: Creaks
+    R29-31-Slow Wood Floor Creaks.flac
+    https://archive.org/details/Red_Library_Creaks  (CC0 1.0)
+  Munakata, Fukuoka Prefecture, Japan - Squid Boats / thomasmartinnutt
+    TsuyazakisquidboatscreakingMASTER.wav
+    https://archive.org/details/aporee_74142_86746  (Public Domain Mark 1.0)
+  Nabrzeże Beniowskiego, 81-001 Gdynia, Polska - Ropes striking the mast of a small yacht. / wpioter
+    LS110236Gdyniamarina29102016.mp3
+    https://archive.org/details/aporee_38745_44263  (Public Domain Mark 1.0)
+  GOLD TAPE: 22 Boats
+    G22-05-Smaller Engine Sputtering.flac
+    https://archive.org/details/GOLD_TAPE_22_Boats  (CC0 1.0)
+  SSE Library: HORNS
+    AIR POWERED/HORNAir_Fog horn with echo_CS_USC.flac
+    https://archive.org/details/SSE_Library_HORNS  (CC0 1.0)
+  Red Library: Foley Props 5
+    R27-32-Heavy Cloth Fluttering or Torch.flac
+    https://archive.org/details/Red_Library_Foley_Props_5  (CC0 1.0)
+
+■ 川、しずく
+  Vallée des artistes, 1630 Linkebeek, Belgique - Small stream - petit ruisseau / Flavien Gillié
+    20240906petitRuisseauLinkebeekDPA4060binauralZoomF3.flac
+    https://archive.org/details/aporee_65196_75293  (Public Domain Mark 1.0)
+  GOLD TAPE: 53 54 Water
+    G53-16-Water Drip.flac
+    https://archive.org/details/GOLD_TAPE_53_54_Water  (CC0 1.0)
+
+■ 風、木、竹
+  Nyker Strandvej 30, 3700 Rønne, Denmark - Wind in pin tree woods / Benjamin Trimoreau
+    Aporee170512001Windinpinetreewoods.mp3
+    https://archive.org/details/aporee_41242_47058  (Public Domain Mark 1.0)
+  Landrellec, 22560 Pleumeur-Bodou, France - Wind on bambou leaves [Landrellec] / Yponomeutaneko !
+    CAPSLandrellecWindonbambouleaves.wav
+    https://archive.org/details/aporee_44996_51126  (Public Domain Mark 1.0)
+  GOLD TAPE: 55 56 Weather Wind
+    G55-13-Steady Wind.flac
+    https://archive.org/details/GOLD_TAPE_55_56_Weather-Wind  (CC0 1.0)
+  GOLD TAPE: 55 56 Weather Wind
+    G55-10-Slow Howling Wind.flac
+    https://archive.org/details/GOLD_TAPE_55_56_Weather-Wind  (CC0 1.0)
+  GOLD TAPE: 55 56 Weather Wind
+    G55-03-Wind in Trees.flac
+    https://archive.org/details/GOLD_TAPE_55_56_Weather-Wind  (CC0 1.0)
+  Red Library: Foley Props 1
+    R16-12-Wooden Spoon and Bowl.flac
+    https://archive.org/details/Red_Library_Foley_Props_1  (CC0 1.0)
+
+■ 雨、傘、雷
+  Innstraße 35, 6020 Innsbruck, Österreich - Rain on the umbrella / Vinzenz Mell
+    170606165611regenaufschirmlang.mp3
+    https://archive.org/details/aporee_42286_48219  (Public Domain Mark 1.0)
+  Maribor, Slovenia - Rain drops on the roof of public toilet
+    RaindropsonpublictoiletroofintheMariborpark.mp3
+    https://archive.org/details/aporee_14289_16634  (Public Domain Mark 1.0)
+  Red Library: Nature Rain
+    R22-25-General Rain.flac
+    https://archive.org/details/Red_Library_Nature_Rain  (CC0 1.0)
+  Red Library: Nature Rain
+    R30-24-Rain on Roof and Concrete.flac
+    https://archive.org/details/Red_Library_Nature_Rain  (CC0 1.0)
+  SSE Library: RAIN
+    WOOD/RAINWood_Rain on kitchen roof_CS_USC.flac
+    https://archive.org/details/SSE_Library_RAIN  (CC0 1.0)
+  GOLD TAPE: 46 Thunderstorm & Rain
+    G46-04-Distant Storm.flac
+    https://archive.org/details/GOLD_TAPE_46_Thunderstorm_Rain  (CC0 1.0)
+  GOLD TAPE: 46 Thunderstorm & Rain
+    G46-11-Rolling Thunder.flac
+    https://archive.org/details/GOLD_TAPE_46_Thunderstorm_Rain  (CC0 1.0)
+
+■ ひぐらし
+  録音: Yoshimasa Uchiyama
+    https://www.inaturalist.org/observations/54105335  (CC BY 4.0)
+  録音: Yoshihiro Tokue
+    https://www.inaturalist.org/observations/174652031  (CC BY 4.0)
+  録音: WATANABE Hitoshi 渡辺仁
+    https://www.inaturalist.org/observations/177477061  (CC BY 4.0)
+
+■ みんみん蝉
+  iNaturalist の録音
+    https://www.inaturalist.org/observations/385046937  (CC0 1.0)
+  録音: 岸本年郎
+    https://www.inaturalist.org/observations/314446818  (CC BY 4.0)
+  録音: mami_t_t
+    https://www.inaturalist.org/observations/91391715  (CC BY 4.0)
+
+■ 油蝉、蝉しぐれ
+  iNaturalist の録音
+    https://www.inaturalist.org/observations/387057184  (CC0 1.0)
+  録音: Yoshihiro Tokue
+    https://www.inaturalist.org/observations/175675377  (CC BY 4.0)
+  録音: mami_t_t
+    https://www.inaturalist.org/observations/90859114  (CC BY 4.0)
+  録音: WATANABE Hitoshi 渡辺仁
+    https://www.inaturalist.org/observations/94534965  (CC BY 4.0)
+
+■ つくつく法師
+  Fukutsu, Fukuoka Prefecture, Japan - Late Summer Cicadas / thomasmartinnutt
+    LateSUmmerCicadassaitozakiMASTER.wav
+    https://archive.org/details/aporee_73431_85817  (Public Domain Mark 1.0)
+
+■ 鈴虫
+  録音: 岸本年郎
+    https://www.inaturalist.org/observations/308057302  (CC BY 4.0)
+  録音: 岸本年郎
+    https://www.inaturalist.org/observations/179818658  (CC BY 4.0)
+  録音: 岸本年郎
+    https://www.inaturalist.org/observations/135648854  (CC BY 4.0)
+
+■ こおろぎ
+  録音: WATANABE Hitoshi 渡辺仁
+    https://www.inaturalist.org/observations/244614321  (CC BY 4.0)
+  録音: WATANABE Hitoshi 渡辺仁
+    https://www.inaturalist.org/observations/61550512  (CC BY 4.0)
+  録音: 岸本年郎
+    https://www.inaturalist.org/observations/179815386  (CC BY 4.0)
+
+■ 松虫
+  録音: WATANABE Hitoshi 渡辺仁
+    https://www.inaturalist.org/observations/96244923  (CC BY 4.0)
+  録音: WATANABE Hitoshi 渡辺仁
+    https://www.inaturalist.org/observations/401486324  (CC BY 4.0)
+
+■ 鉦叩
+  録音: 岸本年郎
+    https://www.inaturalist.org/observations/194816871  (CC BY 4.0)
+
+■ 秋の虫
+  Unnamed Road, Haru, Kikuchi, Kumamoto 861-1441, Japan - Mt. Aso Autumn Crickets / thmsntt
+    thomasmartinnuttMtAsoAutumnCrickets.wav
+    https://archive.org/details/aporee_52725_60237  (Public Domain Mark 1.0)
+
+■ 蛙
+  7623 Ōmachi, Kishima District, Saga 849-2101, Japan - Frogs / thomasmartinnutt
+    2018FrogsClean.wav
+    https://archive.org/details/aporee_52740_60255  (Public Domain Mark 1.0)
+
+■ うぐいす、雀、しじゅうから、ひよどり、つばめ
+  iNaturalist の録音
+    https://www.inaturalist.org/observations/367885761  (CC0 1.0)
+  iNaturalist の録音
+    https://www.inaturalist.org/observations/206776175  (CC0 1.0)
+  iNaturalist の録音
+    https://www.inaturalist.org/observations/356654974  (CC0 1.0)
+  iNaturalist の録音
+    https://www.inaturalist.org/observations/367885458  (CC0 1.0)
+  iNaturalist の録音
+    https://www.inaturalist.org/observations/356867013  (CC0 1.0)
+  iNaturalist の録音
+    https://www.inaturalist.org/observations/188787166  (CC0 1.0)
+  iNaturalist の録音
+    https://www.inaturalist.org/observations/357865138  (CC0 1.0)
+
+■ 雉鳩
+  iNaturalist の録音
+    https://www.inaturalist.org/observations/356518326  (CC0 1.0)
+  録音: mami_t_t
+    https://www.inaturalist.org/observations/239788599  (CC BY 4.0)
+
+■ とび、烏、かもめ
+  Higashi Ward, Fukuoka Prefecture, Japan - Tombi Calling. / thomasmartinnutt
+    TombiCalling2MASTER.wav
+    https://archive.org/details/aporee_70109_81662  (Public Domain Mark 1.0)
+  Red Library: Animals Birds
+    R04-46-Seagulls at Beach.flac
+    https://archive.org/details/Red_Library_Animals_Birds  (CC0 1.0)
+  Red Library: Animals Birds
+    R01-71-Close up Seagull.flac
+    https://archive.org/details/Red_Library_Animals_Birds  (CC0 1.0)
+  iNaturalist の録音
+    https://www.inaturalist.org/observations/188787162  (CC0 1.0)
+  iNaturalist の録音
+    https://www.inaturalist.org/observations/250986351  (CC0 1.0)
+
+■ 青葉木菟、梟
+  iNaturalist の録音
+    https://www.inaturalist.org/observations/349724208  (CC0 1.0)
+  録音: Gen Bon
+    https://www.inaturalist.org/observations/291198412  (CC BY 4.0)
+  録音: WATANABE Hitoshi 渡辺仁
+    https://www.inaturalist.org/observations/78075690  (CC BY 4.0)
+
+■ 猫
+  GOLD TAPE: 12 Animals
+    G12-36-Cat Meows.flac
+    https://archive.org/details/GOLD_TAPE_12_Animals  (CC0 1.0)
+  iNaturalist の録音
+    https://www.inaturalist.org/observations/283581037  (CC0 1.0)
+  iNaturalist の録音
+    https://www.inaturalist.org/observations/346993656  (CC0 1.0)
+
+■ 風鈴
+  SSE Library: BELLS
+    HANDBELL/BELLHand_Glass bell; medium size_CS_USC.wav
+    https://archive.org/details/SSE_Library_BELLS  (CC0 1.0)
+  Versilian Community Sample Library / Versilian Studios
+    https://github.com/sgossner/VCSL  (CC0 1.0)
+
+■ お寺の鐘、神社の鈴、賽銭
+  Mii-dera
+    54Miidera.mp3
+    https://archive.org/details/aporee_31518_36212  (Public Domain Mark 1.0)
+  Manazuru, Kanagawa, Japan - Kibune Jinja, shrine / Satoshi Sugiyama
+    STE057.wav
+    https://archive.org/details/aporee_59581_68404  (Public Domain Mark 1.0)
+  Red Library: Foley Props 1
+    R15-81-Metal Clanking Coins.flac
+    https://archive.org/details/Red_Library_Foley_Props_1  (CC0 1.0)
+
+■ 踏切
+  Оямаканаитё, Итабаси, Токио 173-0024, Япония - Railroad crossing
+    0002010227.mp3
+    https://archive.org/details/aporee_32961_37865  (Public Domain Mark 1.0)
+
+■ 電車
+  Karvina, Czechia - 965 clickety-clack train ride with announcements / Piotrek Zyla
+    965BIKARWINAinsidetrainwithannouncementsat1103230502003.flac
+    https://archive.org/details/aporee_61800_71101  (Public Domain Mark 1.0)
+  Anykščiai, Lithuania, in a train / alas23/sala
+    traukinys1.mp3
+    https://archive.org/details/aporee_24599_28537  (Public Domain Mark 1.0)
+  SSE Library: TRAINS
+    CLACK/TRNClak_Train coasts by at distance; then close;_CS_USC.flac
+    https://archive.org/details/SSE_Library_TRAINS  (CC0 1.0)
+  Tokyo, Nishiwaseda district, Toden Arakawa Line - ride on the only tram line in tokyo / maciej janasik
+    tram45.mp3
+    https://archive.org/details/aporee_17564_20442  (Public Domain Mark 1.0)
+  Red Library: Doors
+    R09-06-Sliding Door.flac
+    https://archive.org/details/Red_Library_Doors  (CC0 1.0)
+  GOLD TAPE: 47 48 49 Trains
+    G48-12-Diesel Train In  Brakes.flac
+    https://archive.org/details/GOLD_TAPE_47_48_49_Trains  (CC0 1.0)
+  GOLD TAPE: 47 48 49 Trains
+    G49-01-Wooden Train Compartment Doors.flac
+    https://archive.org/details/GOLD_TAPE_47_48_49_Trains  (CC0 1.0)
+
+■ 足音
+  Ueno Park, Arrondissement de Taitō, Japon - Footsteps on gravel - Pas sur le gravier. / Flavien Gillié
+    20250928UenopasgraviersDPA4060AB.flac
+    https://archive.org/details/aporee_71445_83354  (Public Domain Mark 1.0)
+  Red Library: Footsteps 4
+    R22-31-Footsteps Wood Floor with Creaks.flac
+    https://archive.org/details/Red_Library_Footsteps_4  (CC0 1.0)
+  Red Library: Footsteps 1
+    R10-24-Footsteps on Wooden Floor.flac
+    https://archive.org/details/Red_Library_Footsteps_1  (CC0 1.0)
+  Red Library: Footsteps 3
+    R11-06-Walking Slowly Outside.flac
+    https://archive.org/details/Red_Library_Footsteps_3  (CC0 1.0)
+  Red Library: Footsteps 2
+    R10-53-Slow Deliberate Footsteps.flac
+    https://archive.org/details/Red_Library_Footsteps_2  (CC0 1.0)
+  Red Library: Footsteps 2
+    R10-31-Walking in Water.flac
+    https://archive.org/details/Red_Library_Footsteps_2  (CC0 1.0)
+  Red Library: Footsteps 2
+    R10-35-Footsteps in Deep Snow.flac
+    https://archive.org/details/Red_Library_Footsteps_2  (CC0 1.0)
+  Red Library: Footsteps 2
+    R10-45-Footsteps in Snow or Outdoor Terrain.flac
+    https://archive.org/details/Red_Library_Footsteps_2  (CC0 1.0)
+  Red Library: Footsteps 2
+    R10-56-Footsteps on Metal Staircase.flac
+    https://archive.org/details/Red_Library_Footsteps_2  (CC0 1.0)
+  Red Library: Footsteps 2
+    R10-42-Muffled Steps on Floor or Stairs.flac
+    https://archive.org/details/Red_Library_Footsteps_2  (CC0 1.0)
+  Red Library: Footsteps 2
+    R10-39-Outdoor Footsteps.flac
+    https://archive.org/details/Red_Library_Footsteps_2  (CC0 1.0)
+  Red Library: Footsteps 4
+    R25-21-Muddy Footsteps with Bridle Rattles.flac
+    https://archive.org/details/Red_Library_Footsteps_4  (CC0 1.0)
+
+■ 戸、呼び鈴、自転車のベル
+  Red Library: Bells, Horns, Whistles
+    R04-62-Shop Bell.flac
+    https://archive.org/details/Red_Library_Bells_Horns_Whistles  (CC0 1.0)
+  Red Library: Bells, Horns, Whistles
+    R04-61-Bicycle Bell.flac
+    https://archive.org/details/Red_Library_Bells_Horns_Whistles  (CC0 1.0)
+  SSE Library: DOORS
+    SLIDING/DOORSlid_Sliding wooden door; open close & lock_CS_USC.flac
+    https://archive.org/details/SSE_Library_DOORS  (CC0 1.0)
+  Red Library: Doors
+    R09-06-Sliding Door.flac
+    https://archive.org/details/Red_Library_Doors  (CC0 1.0)
+
+■ 喫茶店(話し声、器、椅子、頁、時計)
+  Grandfather Clock, Hackney, London, UK - Time Passes / david.j.pitt
+    GrandfatherClock.mp3
+    https://archive.org/details/aporee_52813_60333  (Public Domain Mark 1.0)
+  Red Library: Creaks
+    R17-41-Wooden Chair.flac
+    https://archive.org/details/Red_Library_Creaks  (CC0 1.0)
+  Old book / cori
+    https://commons.wikimedia.org/wiki/File:Old_book.ogg  (パブリックドメイン)
+  Turning a page / planish
+    https://commons.wikimedia.org/wiki/File:Turning_a_page.ogg  (パブリックドメイン)
+  Red Library: Foley Props 2
+    R19-11-Set Cup Down on Table.flac
+    https://archive.org/details/Red_Library_Foley_Props_2  (CC0 1.0)
+  Red Library: Crowds Indoor 1
+    R05-14-Indistinct Murmur.flac
+    https://archive.org/details/Red_Library_Crowds_Indoor_1  (CC0 1.0)
+  SSE Library: CROWDS
+    WALLA/CRWDWalla_Good church picnic walla with some dishes;_CS_USC.flac
+    https://archive.org/details/SSE_Library_CROWDS  (CC0 1.0)
+  Red Library: Foley Props 2
+    R21-40a-Bed or Chair Movement.flac
+    https://archive.org/details/Red_Library_Foley_Props_2  (CC0 1.0)
+
+■ 銭湯
+  Red Library: Impacts
+    R28-55-Thumps on Large Hollow Wooden Surface.flac
+    https://archive.org/details/Red_Library_Impacts  (CC0 1.0)
+  Red Library: Water 2
+    R27-11-Water Splash Into and Out of Tub..flac
+    https://archive.org/details/Red_Library_Water_2  (CC0 1.0)
+
+■ 自動販売機、室外機、ラムネ
+  日本, 北海道斜里郡小清水町小清水 - a vending machine
+    avendingmachine.mp3
+    https://archive.org/details/aporee_15109_17630  (Public Domain Mark 1.0)
+  Cronulla, NSW, Australia - Amazing droning air conditioner and then it stopped... / Jeremy Hegge
+    WHY.mp3
+    https://archive.org/details/aporee_24955_28950  (Public Domain Mark 1.0)
+  Red Library: Foley Props 1
+    R17-08-Bottles and Dishes.flac
+    https://archive.org/details/Red_Library_Foley_Props_1  (CC0 1.0)
+  SSE Library: FOOD & DRINK
+    DRINKING/FOODDrnk_Opening a can of beer or soda with opener;_CS_USC.flac
+    https://archive.org/details/SSE_Library_FOOD_DRINK  (CC0 1.0)
+  Red Library: Foley Props 5
+    R30-41-Pull Corks Out of Bottle.flac
+    https://archive.org/details/Red_Library_Foley_Props_5  (CC0 1.0)
+
+■ 花火
+  Japan, 〒811-3217 Fukuoka, Fukutsu, Chūō, 5-chōme−20−７ BOXK-81 - Firework Reflections / thomasmartinnutt
+    FireworksReflectionsShort.wav
+    https://archive.org/details/aporee_65361_75499  (Public Domain Mark 1.0)
+
+■ ピアノ、チェレスタ
+  Versilian Community Sample Library / Versilian Studios
+    https://github.com/sgossner/VCSL  (CC0 1.0)
