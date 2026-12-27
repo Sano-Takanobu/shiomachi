@@ -28,6 +28,8 @@
 <script>
 // the photo is looked at for a moment, then it moves; it does not wait for the town
 setTimeout(() => { const v = document.querySelector('#entry video'); if (v && !matchMedia('(prefers-reduced-motion:reduce)').matches) v.play().then(() => v.classList.add('on'), () => {}); }, Math.max(0, 1500 - performance.now()));
+// on a slow line the program itself may not have arrived by the time the film is over
+setTimeout(() => { const n = document.querySelector('#entry:not(.live):not(.open) small:empty'); if (n) { n.textContent = '潮を待っています'; n.className = 'on busy'; } }, 13600 - performance.now());
 </script>
 <script type="module" src="./main.js"></script>
 </body>

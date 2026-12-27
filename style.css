@@ -13,6 +13,7 @@ html,body{margin:0;height:100%;background:#0c1a22;overflow:hidden;overscroll-beh
 #entry p{position:absolute;left:0;right:0;top:var(--p);margin:0;text-align:center;font-family:Line,var(--f);font-size:clamp(16px,3.3cqh,32px);line-height:1.7;letter-spacing:.14em;text-indent:.14em;word-break:keep-all;animation:line 1.3s .3s ease both}
 #entry small{position:absolute;left:6cqw;right:6cqw;bottom:4.4cqh;text-align:center;font-size:clamp(12px,1.75cqh,15px);line-height:1.5;letter-spacing:.16em;opacity:0;transition:opacity 1.2s}
 #entry small.on{opacity:.72}
+#entry small.busy{animation:busy 2.6s ease-in-out infinite}
 #entry button{position:absolute;inset:0;width:100%;height:100%;background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 #entry button:focus-visible{outline:2px solid var(--sea);outline-offset:-8px}
 #entry.open{pointer-events:none}
@@ -22,6 +23,7 @@ html,body{margin:0;height:100%;background:#0c1a22;overflow:hidden;overscroll-beh
 @media (orientation:portrait){#entry{--w:33cqh;--t:13cqh;--h:62cqh;--p:79.5cqh}#entry p{font-size:clamp(17px,2.7cqh,30px)}#entry small{font-size:clamp(12px,1.6cqh,15px);letter-spacing:.06em}}
 @media (orientation:portrait) and (min-aspect-ratio:13/20){#entry p{font-size:min(2.7cqh,3.2cqw)}}
 @keyframes line{from{opacity:0}}
+@keyframes busy{50%{opacity:.36}}
 #ui{position:fixed;inset:0;pointer-events:none}
 #ui button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;pointer-events:auto}
 #ui button:focus-visible,#ui input:focus-visible{outline:2px solid var(--sea);outline-offset:4px;border-radius:4px}
