@@ -59,10 +59,14 @@ html,body{margin:0;height:100%;background:#0c1a22;overflow:hidden;overscroll-beh
 .book .shots a{display:block;background:#fffdf6;padding:6px 6px 18px;box-shadow:0 2px 9px #24363f30;pointer-events:auto}
 .book .shots img{display:block;width:100%}
 .book .shots button{grid-column:1/3;justify-self:start;padding:6px 0;border-bottom:1px solid #24363f33}
+.book .how{margin:0;line-height:1.95;font-size:14px}
+.book .how span{display:inline-block;min-width:5.2em}
 .book .back{margin-top:30px;font-size:18px!important;letter-spacing:.16em;border-bottom:1px solid var(--ink)!important;padding:8px 2px!important}
 /* by touch the way back stays in sight above the pages */
 .book .bar{position:sticky;top:-38px;z-index:1;margin:-38px -40px 8px;padding:max(6px,env(safe-area-inset-top)) 40px 6px;background:var(--paper)}
 .book .bar .back{margin:0;min-height:44px}
+/* a fingertip needs about 44px, and the words not chosen must stay readable */
+@media (pointer:coarse){.book{font-size:16px}.book .opt{gap:0 6px;margin-left:-8px}.book .opt button{min-width:44px;min-height:44px;padding:0 8px;text-align:left;opacity:.78}.book .opt button[aria-pressed=true]{border-color:#0000;text-decoration:underline;text-decoration-color:var(--vermilion);text-underline-offset:7px}.book .places{gap:0 14px}.book .places button,.book .shots button{min-height:44px;min-width:44px}.book input[type=range]{height:44px}.book .row a{line-height:44px}.title .go{padding:16px 6px}}
 /* the viewfinder */
 .finder{position:absolute;inset:0;opacity:0;transition:opacity .3s}
 .finder.on{opacity:1}
