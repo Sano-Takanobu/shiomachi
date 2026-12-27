@@ -4,11 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>潮待町</title>
+<meta name="description" content="世界で最も居心地のよい町を、つくろうとしました。">
+<meta property="og:title" content="潮待町">
+<meta property="og:description" content="世界で最も居心地のよい町を、つくろうとしました。">
+<meta property="og:image" content="https://sano-takanobu.github.io/shiomachi/entry/wide.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:,">
+<link rel="preload" href="./entry/line.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="./style.css">
 </head>
 <body>
 <canvas id="view"></canvas>
+<div id="entry">
+<div class="shot">
+<picture><source media="(orientation:portrait)" srcset="./entry/tall.jpg"><img fetchpriority="high" src="./entry/wide.jpg" alt="夕暮れの海辺の駅。ホームの電灯がともり、線路の先に町が見える"></picture>
+<video muted playsinline preload="auto"><source media="(orientation:portrait)" src="./entry/tall.mp4" type="video/mp4"><source src="./entry/wide.mp4" type="video/mp4"></video>
+</div>
+<div class="frame"></div>
+<p>世界で最も居心地のよい町を、<wbr>つくろうとしました。</p>
+<small role="status"></small>
+<button aria-label="町に入る"></button>
+</div>
+<script>
+// the photo is looked at for a moment, then it moves; it does not wait for the town
+setTimeout(() => { const v = document.querySelector('#entry video'); if (v && !matchMedia('(prefers-reduced-motion:reduce)').matches) v.play().then(() => v.classList.add('on'), () => {}); }, Math.max(0, 1500 - performance.now()));
+</script>
 <script type="module" src="./main.js"></script>
 </body>
 </html>
