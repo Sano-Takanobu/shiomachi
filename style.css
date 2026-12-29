@@ -46,14 +46,23 @@ html,body{margin:0;height:100%;background:#0c1a22;overflow:hidden;overscroll-beh
 .voice.off::after{display:none}
 .place{position:absolute;right:max(5vw,24px);top:12vh;writing-mode:vertical-rl;font-size:clamp(22px,3.9vh,36px);letter-spacing:.34em;opacity:0;transition:opacity 2s;text-shadow:0 1px 14px #0a1a24dd}
 .place.on{opacity:.96}
-.keys{position:absolute;left:max(4vw,20px);bottom:5vh;font-size:14px;line-height:2.15;letter-spacing:.1em;opacity:0;transition:opacity 1.6s;text-shadow:0 0 5px #0a2030,0 0 16px #0a2030}
-.keys.on{opacity:.94}
-.keys span{display:inline-block;min-width:7.2em}
+.keys{position:absolute;left:max(4vw,20px);bottom:5vh;padding:11px 20px 12px;border-radius:12px;background:#f8f1e2ee;color:var(--ink);font-size:16px;line-height:1.95;letter-spacing:.06em;opacity:0;transition:opacity 1.2s;box-shadow:0 3px 16px #0a1a2455}
+.keys.on{opacity:1}
+.keys span{display:inline-block;min-width:6em;white-space:nowrap;color:var(--vermilion)}
 .dot{position:absolute;left:50%;top:50%;width:4px;height:4px;margin:-2px;border-radius:50%;background:#fff;opacity:0;transition:opacity .4s;box-shadow:0 0 5px #0008}
 .dot.on{opacity:.55}
 .memo{position:absolute;right:max(16px,env(safe-area-inset-right));top:max(16px,env(safe-area-inset-top));width:44px;height:44px;opacity:0;transition:opacity .6s}
 .memo.on{opacity:.75}.memo.on:hover{opacity:1}
 .memo svg{width:24px;height:24px;filter:drop-shadow(0 1px 4px #0a1a24cc)}
+/* the print of everybody */
+.print{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.6vh;background:#0c1a22b8;opacity:0;transition:opacity .9s;pointer-events:auto;cursor:pointer}
+.print.on{opacity:1}
+.print canvas{display:block;max-width:min(92vw,1180px);max-height:74vh;box-shadow:0 1.2vh 6vh #0008;transform:rotate(-1.2deg) scale(.96);transition:transform 1.4s cubic-bezier(.2,.75,.2,1)}
+.print.on canvas{transform:rotate(-1.2deg)}
+.print p{margin:0;font-size:clamp(14px,1.9vh,17px);letter-spacing:.1em;opacity:0;transition:opacity 1s}
+.print.done p{opacity:.9}
+.print button{padding:.55em 1.5em .6em;border-radius:12px;background:#f8f1e2;color:var(--ink);font-size:clamp(16px,2.1vh,19px);letter-spacing:.08em;opacity:0;transition:opacity 1s;visibility:hidden}
+.print.done button{opacity:1;visibility:visible}
 /* the notebook */
 .book{position:absolute;right:0;top:0;bottom:0;width:min(430px,100vw);box-sizing:border-box;padding:38px 40px 30px;overflow:auto;background:var(--paper);background-image:radial-gradient(#7a6a4a12 1px,#0000 1.4px),radial-gradient(#7a6a4a0d 1px,#0000 1.2px);background-size:9px 11px,7px 6px;background-position:0 0,4px 3px;color:var(--ink);transform:translateX(104%);transition:transform .62s cubic-bezier(.2,.75,.2,1),visibility 0s .62s;pointer-events:auto;box-shadow:-18px 0 60px #0a1a2466;visibility:hidden;font-size:15px}
 .book.on{transform:none;visibility:visible;transition:transform .62s cubic-bezier(.2,.75,.2,1)}
